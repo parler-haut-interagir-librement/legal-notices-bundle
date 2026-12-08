@@ -1,8 +1,22 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/legal-notices-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.1.3-alpha - 2026-12-08
+
+### Security
+
+- Requires `phil/legal-notices` 0.1.1-alpha, which checks the contact email of a site with `phil/email-address`; earlier
+  versions are no longer accepted.
+
+### Fixed
+
+- The pages show the date a version takes effect as the day of the configuration, a UTC day: Twig drew it in the
+  default time zone of PHP, where a version in force since January 1 read "since December 31" west of Greenwich.
 
 ## 0.1.2-alpha - 2026-12-01
 
