@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=d778883acdc67ecd1e00e0b559a9a2478c67af51de82aaf9e0bedce306806c43 -->
+<!-- phil-dev source-sha256=5678a2f3df9bb8372742006267d7262c57429c9246ae5d46ca77f1d88aa55fc7 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,31 @@ Tous les changements notables de `phil/legal-notices-bundle` sont consignés dan
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.2.0-alpha - 2026-12-11
 
-La prochaine version est la 0.1.3-alpha.
+### Sécurité
+
+- Exige Symfony UX 3.9 (`symfony/ux-toolkit`, `symfony/ux-twig-component`), pour son durcissement des requêtes
+  auxquelles les composants répondent ; les versions antérieures ne sont plus acceptées.
+
+### Modifié
+
+- Accepte `phil/legal-notices` 0.2.0-alpha, sortie le même jour, ainsi que 0.1.1.
+- Exige `phil/backup` 0.2.0-alpha, sortie à côté de cette version ; les versions antérieures ne sont plus acceptées.
+
+### Ajouté
+
+- La conservation des sauvegardes dans la politique de confidentialité, lue de la rotation de phil/backup-bundle à la
+  construction du conteneur : la ligne `backups` (`retention.backups.id`), listée après les durées du calendrier et
+  nommée dans un corps par `${retention.backups}`, sa durée étant la règle la plus longue de la rotation
+  (`rotation: { daily: 7, weekly: 4, monthly: 12 }` énonce « 12 mois »), « conservées sans échéance fixée » sans
+  rotation. Activée par défaut quand phil/backup-bundle est enregistré (`retention.backups.enabled`) ;
+  `retention.backups.interval` (`P1D`) dit la fréquence des sauvegardes, et `retention.backups.labels` ce qu'elles
+  gardent. Une rotation dont la durée ne peut pas s'écrire fait échouer la construction. Voir
+  [phil/backup-bundle](doc/fr/integrations.md#philbackup-bundle). Exige `phil/legal-notices` 0.2.0-alpha, pour
+  `BackupRotation` et `ChainedRetentionDurations`.
+
+## 0.1.3-alpha - 2026-12-08
 
 ### Sécurité
 
