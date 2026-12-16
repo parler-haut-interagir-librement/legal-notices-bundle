@@ -22,16 +22,16 @@
     "require": {
         "php": ">=8.5",
         "ext-intl": "*",
-        "phil/legal-notices": "^0.1.1@dev || ^0.2@dev",
+        "phil/legal-notices": "^0.2.1@dev",
         "psr/clock": "^1.0",
         "psr/event-dispatcher": "^1.0",
         "symfony/clock": "^8.2",
         "symfony/config": "^8.2",
         "symfony/console": "^8.2",
         "symfony/dependency-injection": "^8.2",
-        "symfony/http-foundation": "^8.2",
-        "symfony/http-kernel": "^8.2",
-        "symfony/routing": "^8.2",
+        "symfony/http-foundation": "^8.2.2",
+        "symfony/http-kernel": "^8.2.2",
+        "symfony/routing": "^8.2.2",
         "symfony/translation-contracts": "^3.8",
         "symfony/ux-twig-component": "^3.9",
         "twig/intl-extra": "^3.31",
@@ -40,9 +40,9 @@
     },
     "require-dev": {
         "phil/backup": "^0.2.0@dev",
-        "phil/backup-bundle": "^0.1@dev",
-        "phil/markup": "^0.3@dev",
-        "phil/privacy-bundle": "^0.5@dev",
+        "phil/backup-bundle": "^0.2@dev",
+        "phil/markup": "^0.4@dev",
+        "phil/privacy-bundle": "^0.6@dev",
         "phil/sitemap": "^0.1@dev",
         "phil/sitemap-bundle": "^0.1@dev",
         "phil/structured-data": "^0.1@dev",
@@ -50,14 +50,14 @@
         "phil/ux-kit": ">=0.5.0-alpha <1.0",
         "phpunit/phpunit": "^13.4",
         "psr/log": "^3.0",
-        "symfony/browser-kit": "^8.2",
+        "symfony/browser-kit": "^8.2.2",
         "symfony/css-selector": "^8.2",
         "symfony/event-dispatcher": "^8.2",
         "symfony/framework-bundle": "^8.2",
         "symfony/translation": "^8.2",
         "symfony/twig-bridge": "^8.2",
         "symfony/twig-bundle": "^8.2",
-        "symfony/ux-toolkit": "^3.9",
+        "symfony/ux-toolkit": "^3.9.1",
         "symfony/yaml": "^8.2",
         "twig/extra-bundle": "^3.31",
         "twig/html-extra": "^3.31.1"
@@ -87,7 +87,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.1.x-dev"
+            "dev-main": "0.2.x-dev"
         }
     }
 }
