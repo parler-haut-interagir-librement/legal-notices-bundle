@@ -46,8 +46,8 @@ filled in is escaped, and the services keep nothing between two requests.
 
 ```sh
 composer require phil/legal-notices-bundle
-php bin/console ux:install badge --kit=github.com/parler-haut-interagir-librement/ux-kit
-php bin/console ux:install table --kit=github.com/parler-haut-interagir-librement/ux-kit
+php bin/console ux:install badge --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
+php bin/console ux:install table --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
 ```
 
 The recipe of the bundle registers it, mounts its routes, and writes its configuration with the two documents as
@@ -85,9 +85,9 @@ This site is published by **${publisher_name}**, ${publisher_address}.
 
 ## Requirements
 
-PHP 8.5 or later with `ext-intl`, Symfony 8.2 or later, Twig with twig/intl-extra and twig/string-extra, Symfony UX Twig Components and the
-recipes `badge` and `table` of the PHIL UX kit, or of the Shadcn kit on Tailwind; phil/markup, phil/privacy-bundle,
-phil/terms-bundle and phil/sitemap-bundle are optional.
+PHP 8.5 or later with `ext-intl`, Symfony 8.2.2 or later, Twig with twig/intl-extra and twig/string-extra, Symfony UX
+Twig Components and the recipes `badge` and `table` of the PHIL UX kit, or of the Shadcn kit on Tailwind; phil/markup,
+phil/privacy-bundle, phil/terms-bundle and phil/sitemap-bundle are optional.
 
 ## Contributing
 

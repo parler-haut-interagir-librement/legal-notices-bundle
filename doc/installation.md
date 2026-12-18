@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- PHP 8.5 or later with `ext-intl`, Symfony 8.2 or later and Twig, with the Twig bundle and the translator for the
+- PHP 8.5 or later with `ext-intl`, Symfony 8.2.2 or later and Twig, with the Twig bundle and the translator for the
   pages.
 - Symfony UX Twig Components and the recipes `badge` and `table` of the PHIL UX kit, installed by the Symfony UX
   Toolkit, for the pages; twig/intl-extra writes their lists in the language of the page, and twig/string-extra makes
@@ -43,8 +43,8 @@ The pages draw their badges and their table with recipes of the PHIL UX kit, cop
 Symfony UX Toolkit; `PhilLegalNoticesBundle::RECIPES` lists them:
 
 ```sh
-php bin/console ux:install badge --kit=github.com/parler-haut-interagir-librement/ux-kit
-php bin/console ux:install table --kit=github.com/parler-haut-interagir-librement/ux-kit
+php bin/console ux:install badge --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
+php bin/console ux:install table --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
 ```
 
 A site on Tailwind installs the same recipes from the Shadcn kit of the Toolkit instead; the pages are tested with

@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=eb5763b91c633db7fca43e4fff44880d0fd4a26c603c10a95d456b7f55c0db13 -->
+<!-- phil-dev source-sha256=3994b8a2151cd6b7d0c66c6f10e8a6211a4fdaf3f8ee01c92ca72959fea285a7 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,23 @@
 Tous les changements notables de `phil/legal-notices-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.2-alpha - 2026-12-18
+
+### Modifié
+
+- Les dépendances de développement prennent `phil/backup` 0.3, la version mineure publiée le 2026-12-16, et aucune plus
+  ancienne.
+- Les dépendances de développement prennent `phil/ux-kit-bundle`, le nouveau nom de `phil/ux-kit`, que les suggestions
+  nomment aussi.
+
+### Sécurité
+
+- Exige `symfony/ux-twig-component` en 3.9.1 : la version de sécurité de Symfony UX du 2026-12-16 l'associe au
+  `symfony/ux-live-component` corrigé, qui l'exige, et les versions antérieures ne sont plus acceptées.
+  `symfony/ux-twig-component` n'a pas d'avis propre ; les avis de `symfony/ux-live-component` qu'il accompagne :
+  `CVE-2026-152708`, `CVE-2026-152709`, `CVE-2026-152722`, `CVE-2026-152727`, `CVE-2026-152733`, `CVE-2026-152734` et
+  `CVE-2026-153407`.
 
 ## 0.2.1-alpha - 2026-12-16
 

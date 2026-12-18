@@ -1,10 +1,10 @@
-<!-- phil-dev source-sha256=76cb4e8a95eb189093b8eb7c4903f898100f52397ca804360bad55fc138fa8ca -->
+<!-- phil-dev source-sha256=1593b85af496c9f37742f52b86b8d093e2c13dde77402ed866229330382ca5a6 -->
 # Installation
 
 ## Prérequis
 
-- PHP 8.5 ou plus récent avec `ext-intl`, Symfony 8.2 ou plus récent et Twig, avec le bundle Twig et le traducteur pour
-  les pages.
+- PHP 8.5 ou plus récent avec `ext-intl`, Symfony 8.2.2 ou plus récent et Twig, avec le bundle Twig et le traducteur
+  pour les pages.
 - Symfony UX Twig Components et les recettes `badge` et `table` du kit PHIL UX, installées par le Symfony UX Toolkit,
   pour les pages ; twig/intl-extra écrit leurs listes dans la langue de la page, et
   twig/string-extra met en majuscule la première lettre d'un lien du pied de page sans abaisser les autres.
@@ -46,8 +46,8 @@ Les pages dessinent leurs badges et leur tableau avec des recettes du kit PHIL U
 Symfony UX Toolkit ; `PhilLegalNoticesBundle::RECIPES` les liste :
 
 ```sh
-php bin/console ux:install badge --kit=github.com/parler-haut-interagir-librement/ux-kit
-php bin/console ux:install table --kit=github.com/parler-haut-interagir-librement/ux-kit
+php bin/console ux:install badge --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
+php bin/console ux:install table --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
 ```
 
 Un site sur Tailwind installe plutôt les mêmes recettes depuis le kit Shadcn du Toolkit ; les pages sont testées avec

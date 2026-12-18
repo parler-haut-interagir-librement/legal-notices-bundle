@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=b9279245730f931453e987c1e0c1365c06fa37168333d6951eaab41333ecf664 -->
+<!-- phil-dev source-sha256=d4529f34f638f9f496fc8382bff5b73f25c0626b3f45826497d22ff51a6fecba -->
 # phil/legal-notices-bundle
 
 **Les mentions légales et la politique de confidentialité d'un site Symfony, versionnées, dans chaque locale, à
@@ -49,8 +49,8 @@ phil/markup, chaque valeur insérée est échappée, et les services ne gardent 
 
 ```sh
 composer require phil/legal-notices-bundle
-php bin/console ux:install badge --kit=github.com/parler-haut-interagir-librement/ux-kit
-php bin/console ux:install table --kit=github.com/parler-haut-interagir-librement/ux-kit
+php bin/console ux:install badge --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
+php bin/console ux:install table --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
 ```
 
 La recette du bundle l'enregistre, monte ses routes et écrit sa configuration, avec les deux documents en brouillon et
@@ -88,9 +88,9 @@ This site is published by **${publisher_name}**, ${publisher_address}.
 
 ## Prérequis
 
-PHP 8.5 ou plus récent avec `ext-intl`, Symfony 8.2 ou plus récent, Twig avec twig/intl-extra et twig/string-extra, Symfony UX Twig
-Components et les recettes `badge` et `table` du kit PHIL UX, ou du kit Shadcn sur Tailwind ; phil/markup, phil/privacy-bundle,
-phil/terms-bundle et phil/sitemap-bundle sont facultatifs.
+PHP 8.5 ou plus récent avec `ext-intl`, Symfony 8.2.2 ou plus récent, Twig avec twig/intl-extra et twig/string-extra,
+Symfony UX Twig Components et les recettes `badge` et `table` du kit PHIL UX, ou du kit Shadcn sur Tailwind ;
+phil/markup, phil/privacy-bundle, phil/terms-bundle et phil/sitemap-bundle sont facultatifs.
 
 ## Contribuer
 
