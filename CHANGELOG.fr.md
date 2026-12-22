@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=3994b8a2151cd6b7d0c66c6f10e8a6211a4fdaf3f8ee01c92ca72959fea285a7 -->
+<!-- phil-dev source-sha256=bd53ed401b0d1ab5ad8f8c16c4e3fe74102cbecf7ca8434ace440e01a20879ba -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,25 @@
 Tous les changements notables de `phil/legal-notices-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.3-alpha - 2026-12-22
+
+### Modifié
+
+- Les dépendances de développement prennent `phil/markup` 0.5, `phil/sitemap` 0.2, `phil/sitemap-bundle` 0.2,
+  `phil/structured-data` 0.2 et `phil/structured-data-bundle` 0.2, les versions mineures publiées le 2026-12-18, et
+  aucune plus ancienne.
+
+### Retiré
+
+- Le kit Shadcn du Symfony UX Toolkit n'est plus pris en charge : les pages sont dessinées par `phil/ux-kit-bundle`
+  seul, et les dépendances de développement perdent `symfony/ux-toolkit`.
+
+### Sécurité
+
+- Exige `twig/twig` 3.32.1 : la version de sécurité de Twig du 2026-12-21 corrige les avis sur les versions antérieures,
+  qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé), `CVE-2026-156288`, `CVE-2026-156285` et
+  `CVE-2026-156286`.
 
 ## 0.2.2-alpha - 2026-12-18
 

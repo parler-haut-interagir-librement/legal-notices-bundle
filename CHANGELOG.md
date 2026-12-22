@@ -6,6 +6,25 @@ All notable changes to `phil/legal-notices-bundle` will be documented in this fi
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.3-alpha - 2026-12-22
+
+### Changed
+
+- The development requirements take `phil/markup` 0.5, `phil/sitemap` 0.2, `phil/sitemap-bundle` 0.2,
+  `phil/structured-data` 0.2 and `phil/structured-data-bundle` 0.2, the minor versions published on 2026-12-18, and no
+  earlier ones.
+
+### Removed
+
+- The Shadcn kit of the Symfony UX Toolkit is no longer supported: the pages are drawn by `phil/ux-kit-bundle` alone,
+  and the development requirements drop `symfony/ux-toolkit`.
+
+### Security
+
+- Requires `twig/twig` 3.32.1: the security release of Twig of 2026-12-21 fixes the advisories on the earlier versions,
+  which are no longer accepted. The advisories fixed: `CVE-2026-156287` (high), `CVE-2026-156288`, `CVE-2026-156285` and
+  `CVE-2026-156286`.
+
 ## 0.2.2-alpha - 2026-12-18
 
 ### Changed
