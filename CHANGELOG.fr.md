@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=bd53ed401b0d1ab5ad8f8c16c4e3fe74102cbecf7ca8434ace440e01a20879ba -->
+<!-- phil-dev source-sha256=ecf59e077fbcffa65f79d6f4c99a02645dc825c36eb226cb1abe3f43e641c65d -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,21 @@
 Tous les changements notables de `phil/legal-notices-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.4-alpha - 2026-12-26
+
+### Modifié
+
+- Les dépendances de développement acceptent `phil/privacy-bundle` 0.7, la version mineure qu'ouvre sa branche
+  principale, ainsi que 0.6.
+- Les dépendances de développement prennent `phil/backup` 0.4, et aucune version plus ancienne.
+
+### Sécurité
+
+- Refuse `phil/backup-bundle` avant la 0.3.0-alpha, sa dernière version de sécurité, quand il est installé ; les
+  versions antérieures ne sont plus acceptées.
+- Refuse `phil/markup` avant la 0.6.0-alpha, sa dernière version de sécurité, quand il est installé ; les versions
+  antérieures ne sont plus acceptées.
 
 ## 0.2.3-alpha - 2026-12-22
 

@@ -6,6 +6,21 @@ All notable changes to `phil/legal-notices-bundle` will be documented in this fi
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.4-alpha - 2026-12-26
+
+### Changed
+
+- The development requirements accept `phil/privacy-bundle` 0.7, the minor version its main branch opens, as well as
+  0.6.
+- The development requirements take `phil/backup` 0.4, and no earlier version.
+
+### Security
+
+- Refuses `phil/backup-bundle` before 0.3.0-alpha, its latest security release, when installed; earlier versions are no
+  longer accepted.
+- Refuses `phil/markup` before 0.6.0-alpha, its latest security release, when installed; earlier versions are no
+  longer accepted.
+
 ## 0.2.3-alpha - 2026-12-22
 
 ### Changed
