@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=ecf59e077fbcffa65f79d6f4c99a02645dc825c36eb226cb1abe3f43e641c65d -->
+<!-- phil-dev source-sha256=33ecdaa47cde8695393413b496901cdaaaa8cdb12d5953f5f722cc417e646f78 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,18 @@
 Tous les changements notables de `phil/legal-notices-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.5-alpha - 2026-12-29
+
+### Sécurité
+
+- Refuse `phil/terms-bundle` avant la 0.7.0-alpha quand il est installé, où MySQL laissait passer un membre avec
+  l'acceptation d'un autre ; les versions antérieures ne sont plus acceptées.
+
+### Corrigé
+
+- Exige `phil/legal-notices` 0.2.2-alpha : une page demandée en `fr-CA` montre ses durées de conservation, ses libellés
+  et ses catégories de consentement en français, comme une page demandée en `fr_CA`.
 
 ## 0.2.4-alpha - 2026-12-26
 
